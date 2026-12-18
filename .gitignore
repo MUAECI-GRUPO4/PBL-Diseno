@@ -1,0 +1,40 @@
+# Vivado: ficheros generados
+*.cache/
+*.runs/
+*.sim/
+*.hw/
+*.ip_user_files/
+*.tmp/
+.Xil/
+*.jou
+*.log
+*.str
+*.backup.*
+# Se conserva solo el wrapper del directorio .gen
+*.gen/*
+!*.gen/sources_1/
+*.gen/sources_1/*
+!*.gen/sources_1/bd/
+*.gen/sources_1/bd/*
+!*.gen/sources_1/bd/design_1/
+*.gen/sources_1/bd/design_1/*
+!*.gen/sources_1/bd/design_1/hdl/
+
+# Vitis: ficheros generados
+build/
+export/
+logs/
+_ide/
+.cache/
+.compile_commands/
+compile_commands.json
+.clangd
+*.o
+*.d
+*.elf
+*.lock
+.vitisWorkspace.json
+
+# Sistema
+Thumbs.db
+.DS_Store
