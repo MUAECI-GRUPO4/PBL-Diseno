@@ -49,6 +49,6 @@ Modos de ejecución:
 Otros detalles:
 
 - Bucle principal de 20 ms. El OLED se refresca por páginas (una de ocho por vuelta, imagen completa cada 160 ms).
-- El regulador PI calcula en la FPGA cada 10 ms. El programa solo escribe consigna, Kp, Ki y zona muerta en formato Q16.16 (registros `0x100`–`0x10C`). Valores finales: Kp = 1,4 y Ki = 6,5.
+- El regulador PI calcula en la FPGA cada 10 ms. El programa solo escribe consigna, Kp, Ki y zona muerta en formato Q16.16 (registros `0x100`–`0x10C`). Kp y Ki se ajustan en el menú (ajuste recomendado: 1,4 y 6,5); si ambos valen 0, el programa usa 0,5 y 8,6. La zona muerta se escribe a 0.
 - El INA219 (corriente) se lee por I2C cada 100 ms, con funciones propias con tiempo límite para que un fallo del bus no bloquee el programa.
 - El PWM del motor y de los LED RGB se programa en ciclos de reloj (`pwm_freq`), porque esos IP ya no dividen en hardware.

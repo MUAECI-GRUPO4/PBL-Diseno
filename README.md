@@ -12,13 +12,14 @@ Máster MUAECI, curso 2026-2027.
 │   ├── proyecto_grupo4/       Proyecto (.xpr), diagrama de bloques y restricciones
 │   ├── IPs_filtered/          Repositorio de IP propios (ruta relativa usada por el .xpr)
 │   └── resultados/            Bitstream, XSA exportado e informes de implementación
+├── documentacion/             Hoja, descripción, catálogo de IP y memoria del regulador
 ├── software/                  Aplicación de Vitis 2025.2 (C, standalone, Cortex-A9)
 │   ├── app_grupo_4_final_2/   Aplicación final
 │   └── cabeceras/             Cabeceras de los drivers de los IP propios
 └── pruebas/                   Programas de prueba previos (prueba de concepto y OLED)
 ```
 
-Cada carpeta principal tiene su propio `README.md` con los detalles.
+Cada carpeta principal tiene su propio `README.md` con los detalles. Todos los documentos del proyecto están en [documentacion/](documentacion/README.md).
 
 ## Versión publicada
 
